@@ -44,11 +44,9 @@
       "Bash(uniq *)",
       "Bash(diff *)",
       "Bash(tee *)",
-      "Write(/tmp/**)",
+      "Edit(/tmp/**)",
       "Edit(./.env.example)",
-      "Write(./.env.example)",
-      "Edit(./**/.env.example)",
-      "Write(./**/.env.example)"
+      "Edit(./**/.env.example)"
     ],
     "deny": [
       "Bash(rm *)",
@@ -88,17 +86,13 @@
       "Bash(* ~/.npmrc)",
       "Read(./.env)",
       "Edit(./.env)",
-      "Write(./.env)",
       "Read(./.env*.local)",
       "Edit(./.env*.local)",
-      "Write(./.env*.local)",
       "Read(./**/.env)",
       "Read(./**/.env*.local)",
-      "Write(docs/superpowers/**)",
       "Edit(docs/superpowers/**)",
       "Read(/secrets/**)",
       "Edit(/secrets/**)",
-      "Write(/secrets/**)",
       "Read(~/.netrc)",
       "Read(~/.npmrc)",
       "Read(~/.ssh/**)",
@@ -106,9 +100,7 @@
       "Read(~/.git-credentials)",
       "Read(~/.config/gh/**)",
       "Edit(~/.zshrc)",
-      "Write(~/.zshrc)",
-      "Edit(~/.bashrc)",
-      "Write(~/.bashrc)"
+      "Edit(~/.bashrc)"
     ],
     "disableBypassPermissionsMode": "disable"
   },
