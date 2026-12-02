@@ -49,15 +49,7 @@
       "Edit(./**/.env.example)"
     ],
     "deny": [
-      "Bash(rm *)",
-      "Bash(rm -r *)",
-      "Bash(rm -rf *)",
-      "Bash(rm -fr *)",
-      "Bash(rmdir *)",
-      "Bash(unlink *)",
       "Bash(shred *)",
-      "Bash(find * -delete*)",
-      "Bash(rsync * --delete*)",
       "Bash(sudo *)",
       "Bash(su *)",
       "Bash(curl *)",
@@ -102,7 +94,17 @@
       "Edit(~/.zshrc)",
       "Edit(~/.bashrc)"
     ],
-    "disableBypassPermissionsMode": "disable"
+    "disableBypassPermissionsMode": "disable",
+    "ask": [
+      "Bash(rm *)",
+      "Bash(rm -r *)",
+      "Bash(rm -rf *)",
+      "Bash(rm -fr *)",
+      "Bash(rmdir *)",
+      "Bash(unlink *)",
+      "Bash(find * -delete*)",
+      "Bash(rsync * --delete*)"
+    ]
   },
   "enableAllProjectMcpServers": false,
   "statusLine": {
