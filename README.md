@@ -9,7 +9,6 @@ Personal Claude Code configuration — skills, agents, rules, and hooks used acr
 ├── skills/          # Slash command skills
 ├── agents/          # Subagent definitions
 ├── rules/           # Always-on coding conventions and style rules
-├── hooks/           # Shell scripts triggered by Claude Code events
 └── settings.json    # Permissions and hook wiring
 .github/
 └── workflows/       # CI: Markdown lint, Actions lint
@@ -28,8 +27,6 @@ CLAUDE.md            # Global instructions loaded in every session
 | `/investigating-code`      | Code behavior investigation with reviewer verification   |
 | `/clean-claude-code`       | Interactive cleanup of unused files under `~/.claude/`   |
 | `/adopt-technology`        | Evaluate and adopt a new library or tool                 |
-| `/capture-feedback`        | Capture user corrections and save to memory              |
-| `/analyze-rejections`      | Analyze rejection patterns from recorded feedback        |
 | `/ui-design-base`          | UI design rules that keep screens from looking AI-made   |
 | `/application-icon-design` | App, menu bar, and favicon icons per platform guidelines |
 
