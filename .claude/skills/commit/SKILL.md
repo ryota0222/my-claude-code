@@ -68,27 +68,34 @@ description: Creates Japanese commit messages that follow the Conventional Commi
 - The verb in `description` may be present tense, past tense, or noun form (体言止め)
 - Write `body` as grammatically correct Japanese prose with appropriate punctuation
 
+## When to Write a Body
+
+**By default, write the header line only — no `body`.** Write a `body` only in these cases:
+
+- `fix`: always (state why the bug occurred)
+- Any type, when a **why / why not** cannot be read from the diff or the `description` (e.g. why this approach was chosen, why an obvious alternative was not taken)
+
+Do not add a `body` just to describe the background or summarize the change.
+
 ## Body Length Guidelines
 
 | Target | Guideline |
 | --- | --- |
 | Single line | Wrap at 40 full-width characters (80 columns) |
-| Whole body | One paragraph, 3-4 lines (120-160 full-width characters) as a rule |
-| Upper bound | More than 300 full-width characters or 2 paragraphs means it is too long |
+| Whole body | 1-2 lines (up to about 80 full-width characters) |
+| Upper bound | 3 lines or more means it is too long — narrow it to the reason only |
 
 The wrap width keeps the whole line under 80 columns even after `git log` indents it by 4 spaces. Count a full-width character as 2 columns.
 
-Do not treat cutting characters as the goal. Stay within the guideline by narrowing what goes into the `body`.
-
-- **Include**: why the change was made (motivation), and impact that cannot be read from the diff
-- **Exclude**: an enumeration of what was changed (the `description` and the diff already show it)
+- **Include**: only the reason (why / why not) that cannot be read from the diff
+- **Exclude**: an enumeration of what was changed, background explanations, and anything the `description` already says
 
 ## Rules per Type
 
 ### feat (adding, changing, or removing a feature)
 
 - `description` states which feature was added, changed, or removed
-- `body` is optional. Include it when describing the background makes the intent easier to understand
+- `body` is omitted as a rule. Include it only when a why / why not cannot be read from the diff
 
 ```
 feat(kotlin): トークンを取得するエンドポイントを追加
@@ -116,8 +123,7 @@ fix(kotlin): 外部APIへのリクエストが失敗するバグを修正
 - A change that reorganizes internal structure without altering the behavior of interfaces or endpoints
 - For IaC, this covers changes that do not alter the infrastructure configuration
 - `description` states how the code was changed
-- `body` is **required in principle**. State the motivation for the change
-  - It may be omitted when `description` already conveys the motivation
+- `body` is written only when the motivation (why) cannot be read from the `description` or the diff
 
 ```
 refactor(kotlin): メソッド名を変更
@@ -130,6 +136,8 @@ refactor(kotlin): 未使用変数を削除
 ```
 
 ### Examples of other types
+
+`docs` / `chore` / `test` / `build` / `ci` / `style` / `perf` follow the default: header line only.
 
 ```
 docs: CLAUDE.mdを更新した
