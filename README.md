@@ -19,17 +19,19 @@ CLAUDE.md            # Global instructions loaded in every session
 
 ## Skills
 
-| Skill                    | Description                                            |
-| ------------------------ | ------------------------------------------------------ |
-| `/commit`                | Conventional Commits message in Japanese               |
-| `/create-pr-description` | Japanese PR title and description from branch commits  |
-| `/create-adr`            | Architecture Decision Record                           |
-| `/github-workflow`       | Interactive GitHub Actions workflow generator          |
-| `/investigating-code`    | Code behavior investigation with reviewer verification |
-| `/clean-claude-code`     | Interactive cleanup of unused files under `~/.claude/` |
-| `/adopt-technology`      | Evaluate and adopt a new library or tool               |
-| `/capture-feedback`      | Capture user corrections and save to memory            |
-| `/analyze-rejections`    | Analyze rejection patterns from recorded feedback      |
+| Skill                      | Description                                              |
+| -------------------------- | -------------------------------------------------------- |
+| `/commit`                  | Conventional Commits message in Japanese                 |
+| `/create-pr-description`   | Japanese PR title and description from branch commits    |
+| `/create-adr`              | Architecture Decision Record                             |
+| `/github-workflow`         | Interactive GitHub Actions workflow generator            |
+| `/investigating-code`      | Code behavior investigation with reviewer verification   |
+| `/clean-claude-code`       | Interactive cleanup of unused files under `~/.claude/`   |
+| `/adopt-technology`        | Evaluate and adopt a new library or tool                 |
+| `/capture-feedback`        | Capture user corrections and save to memory              |
+| `/analyze-rejections`      | Analyze rejection patterns from recorded feedback        |
+| `/ui-design-base`          | UI design rules that keep screens from looking AI-made   |
+| `/application-icon-design` | App, menu bar, and favicon icons per platform guidelines |
 
 ## Agents
 
