@@ -42,7 +42,7 @@ Identify from the conversation:
 | **Title** | What was decided (concise, in Japanese) |
 | **Context** | Why the decision was needed, written for someone without the conversation history |
 | **Decision drivers** | The criteria the options are compared against (what must be satisfied, what matters most) |
-| **Alternatives** | What options were considered, with the pros and cons of each, and whether each option meets each decision driver |
+| **Alternatives** | What options were considered, and for each decision driver, whether each option meets it and the evidence |
 | **Decision** | What was chosen, explained against the decision drivers |
 | **Consequences** | Positive, negative, and neutral impacts, and what is not yet verified |
 
@@ -66,12 +66,14 @@ Wait for user approval or modifications before writing the file.
 
 ### Step 4: Write the ADR file
 
-Use the template at `docs/adr/template.md` as the base structure. If the repository has no template yet, create `docs/adr/template.md` first, using these Japanese headings verbatim: `背景` (context), `判断基準` (decision drivers), `検討した案` (a table with the columns `案` / `良い点` / `悪い点`, followed by a comparison table: one row per decision driver, one column per option, ⚪ for meets and × for does not, and a last row `**⚪ の数**`), `決定` (decision), and `結果` (consequences, with the subsections `良くなること`, `悪くなること、引き受けること`, and `まだ確かめていないこと`).
+Use the template at `docs/adr/template.md` as the base structure. If the repository has no template yet, create `docs/adr/template.md` first, using these Japanese headings verbatim: `背景` (context), `判断基準` (decision drivers), `検討した候補` (one table with one row per decision driver and one column per option; each cell is ⚪ for meets or × for does not, followed by the evidence; a last row `**⚪ の数**`; and the source links listed per option below the table), `決定` (decision), and `結果` (consequences, with the subsections `良くなること`, `悪くなること、引き受けること`, and `まだ確かめていないこと`).
 
 - Filename: `docs/adr/NNNN-title-with-dashes.md` (NNNN = next sequential number, title in English kebab-case)
 - Content: Written in **Japanese** (per project language policy)
 - Date: Today's date in YYYY-MM-DD format
 - Author: Ask the user, or use the git user name
+
+Whether something counts for or against an option depends on the decision drivers, so do not list pros and cons apart from them. If something about an option matters to the decision but fits no driver, add a driver or leave it out of the decision.
 
 ### Step 5: Update the ADR index
 
@@ -82,7 +84,7 @@ Add an entry to the ADR list table in `docs/adr/README.md` (create it if it does
 - [ ] Context explains WHY the decision was needed (not just WHAT), without one person's working circumstances
 - [ ] Decision drivers are listed before the alternatives
 - [ ] At least one alternative was considered and documented
-- [ ] Every option is marked ⚪ or × against every decision driver, and each mark follows from a fact written in the ADR
+- [ ] Every option is marked ⚪ or × against every decision driver, with the evidence in the same cell
 - [ ] Decision states the reasoning against the decision drivers, not just the choice
 - [ ] Facts about the options link to official sources with an as-of date
 - [ ] Consequences include both positive AND negative impacts
