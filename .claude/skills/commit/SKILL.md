@@ -81,8 +81,8 @@ Do not add a `body` just to describe the background or summarize the change.
 
 | Target | Guideline |
 | --- | --- |
-| Single line | Wrap at 40 full-width characters (80 columns) |
-| Whole body | 1-2 lines (up to about 80 full-width characters) |
+| Single line | Wrap at 38 full-width characters (76 columns) |
+| Whole body | 1-2 lines (up to about 76 full-width characters) |
 | Upper bound | 3 lines or more means it is too long — narrow it to the reason only |
 
 The wrap width keeps the whole line under 80 columns even after `git log` indents it by 4 spaces. Count a full-width character as 2 columns.
